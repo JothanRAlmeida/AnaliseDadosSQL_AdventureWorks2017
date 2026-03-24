@@ -1,12 +1,14 @@
 ## Análise de Vendas — AdventureWorks
 
-📌 Contexto do Projeto
+### Contexto do Projeto
+
 A Adventure Works Cycles é uma empresa fictícia presente na base de dados AdventureWorks2017, especializada na venda de bicicletas, acessórios e vestuário esportivo.
 Nos últimos anos, a empresa observou variações no desempenho de vendas e solicitou uma análise de dados para compreender melhor o comportamento do faturamento e identificar oportunidades de melhoria na estratégia comercial.
 Diante disso, foi realizada uma análise exploratória de vendas utilizando SQL, com o objetivo de responder algumas perguntas de negócio importantes.
 As consultas foram executadas utilizando Microsoft SQL Server.
 
-🎯 Objetivo da Análise
+### Objetivo da Análise
+
 O objetivo deste projeto é analisar o desempenho das vendas da empresa e gerar insights que possam auxiliar na tomada de decisões estratégicas.
 As principais perguntas de negócio que nortearam a análise foram:
 
@@ -16,7 +18,8 @@ As principais perguntas de negócio que nortearam a análise foram:
 - Existe variação significativa nas vendas ao longo dos meses?
 - Quais categorias de produtos geram mais faturamento?
 
-🧠 Metodologia de Análise
+### Metodologia de Análise
+
 A análise foi dividida em cinco etapas principais.
 
 1️⃣ Visão Geral das Vendas
