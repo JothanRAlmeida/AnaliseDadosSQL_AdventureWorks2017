@@ -22,43 +22,44 @@ As principais perguntas de negócio que nortearam a análise foram:
 
 A análise foi dividida em cinco etapas principais.
 
-1️⃣ Visão Geral das Vendas
-Foi realizada uma análise do faturamento anual da empresa, considerando:
+1. Visão Geral das Vendas
+   Foi realizada uma análise do faturamento anual da empresa, considerando:
 
 - Receita total
 - Número de pedidos realizados
 - Quantidade total de produtos vendidos
   Essa análise permite entender a evolução geral do desempenho comercial da empresa.
 
-2️⃣ Produtos com Maior Faturamento
-Foram identificados os 10 produtos que mais geraram receita ao longo do período analisado.
-Essa análise ajuda a compreender:
+2. Produtos com Maior Faturamento
+   Foram identificados os 10 produtos que mais geraram receita ao longo do período analisado.
+   Essa análise ajuda a compreender:
 
 - Quais produtos possuem maior impacto financeiro
 - Quais itens podem receber maior foco em estratégias de marketing ou vendas
 
-3️⃣ Ranking de Clientes
-Foi criado um ranking de clientes com base no valor total gasto, incluindo também:
+3.  Ranking de Clientes
+    Foi criado um ranking de clientes com base no valor total gasto, incluindo também:
 
 - Número de pedidos realizados
 - Ticket médio por cliente
   Essa análise permite identificar clientes de alto valor, que podem ser alvo de estratégias de fidelização ou programas de relacionamento.
 
-4️⃣ Evolução Mensal de Vendas
-Foi analisada a evolução do faturamento ao longo dos meses, permitindo identificar:
+4. Evolução Mensal de Vendas
+   Foi analisada a evolução do faturamento ao longo dos meses, permitindo identificar:
 
 - Períodos de crescimento ou queda nas vendas
 - Possíveis padrões de sazonalidade
   Esse tipo de análise é comum em cenários reais de negócios para monitorar tendências de desempenho.
 
-5️⃣ Desempenho por Categoria de Produto
-Por fim, foi analisado o desempenho de vendas por categoria de produto, permitindo identificar quais categorias possuem maior participação na receita total da empresa.
-Essa análise ajuda na tomada de decisões relacionadas a:
+5. Desempenho por Categoria de Produto
+   Por fim, foi analisado o desempenho de vendas por categoria de produto, permitindo identificar quais categorias possuem maior participação na receita total da empresa.
+   Essa análise ajuda na tomada de decisões relacionadas a:
 
 - Gestão do portfólio de produtos
 - Priorização de investimentos comerciais
 
-⚙️ Critérios Técnicos Utilizados na Análise
+### Critérios Técnicos Utilizados na Análise
+
 Durante a análise foi necessário considerar a estrutura do modelo de dados da base AdventureWorks2017.
 Para garantir consistência nas métricas utilizadas, foram adotados os seguintes critérios:
 
@@ -66,13 +67,14 @@ Para garantir consistência nas métricas utilizadas, foram adotados os seguinte
 - Para análises de desempenho de produtos, foi utilizada a coluna LineTotal, que representa a receita gerada pelos itens vendidos em cada pedido.
   Essa distinção é importante porque TotalDue representa o valor financeiro completo da transação, enquanto LineTotal reflete apenas o valor relacionado aos produtos.
 
-🛠 Ferramentas Utilizadas
+### Ferramentas Utilizadas
 
 - SQL
 - Microsoft SQL Server
 - AdventureWorks2017
 
-📚 Aprendizados
+### Aprendizados
+
 Durante o desenvolvimento deste projeto foi possível praticar e aplicar conceitos importantes de SQL para análise de dados, como:
 
 - Agregações (SUM, COUNT)
