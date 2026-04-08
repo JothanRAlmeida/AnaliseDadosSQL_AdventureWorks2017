@@ -7,7 +7,7 @@ SELECT
 	CONCAT(PP.FirstName,' ',PP.LastName) AS Nome,
 	COUNT(DISTINCT SH.SalesOrderID) AS [Qtde. Compras],
 	CAST(SUM(SD.LineTotal) AS DECIMAL(10,2)) AS [Total Gasto],
-	CAST((SUM(SD.LineTotal)*1.0)/COUNT(SD.LineTotal) AS DECIMAL(10,2)) AS [Ticket Médio Cliente]
+	CAST((SUM(SD.LineTotal)*1.0)/COUNT(SD.LineTotal) AS DECIMAL(10,2)) AS [Ticket Medio Cliente]
 FROM Sales.SalesOrderHeader SH
 INNER JOIN Sales.SalesOrderDetail SD
 	ON SH.SalesOrderID = SD.SalesOrderID

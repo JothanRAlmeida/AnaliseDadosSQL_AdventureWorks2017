@@ -3,8 +3,8 @@
 
 WITH FaturamentoProdutos AS (
 	SELECT 
-		S.ProductID, 
-		P.Name,
+		S.ProductID AS Id_Produto, 
+		P.Name AS Nome,
 		SUM(S.OrderQty) AS [Qtde. Vendas],
 		CAST(SUM(S.LineTotal) AS DECIMAL(10,2)) AS [Faturamento]
 	FROM Sales.SalesOrderDetail S
