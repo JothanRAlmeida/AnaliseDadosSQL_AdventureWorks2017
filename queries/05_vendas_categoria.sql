@@ -5,8 +5,8 @@ SELECT
 	PSC.ProductCategoryID,
 	PC.Name,
 	SUM(SOD.OrderQty) AS [Quantidade Vendida],
-	SUM(SOD.LineTotal) AS [Valor Total],
-	SUM(SOD.LineTotal)*1.0/SUM(SOD.OrderQty) AS [Ticket Médio]
+	CAST(SUM(SOD.LineTotal) AS DECIMAL(10,2)) AS [Valor Total],
+	CAST(SUM(SOD.LineTotal)*1.0/SUM(SOD.OrderQty) AS DECIMAL(10,2)) AS [Ticket Médio]
 FROM Sales.SalesOrderDetail SOD
 INNER JOIN Production.Product PP
 	ON SOD.ProductID = PP.ProductID
