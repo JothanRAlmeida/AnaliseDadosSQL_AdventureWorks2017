@@ -1,18 +1,25 @@
 
 --TOP 10 PRODUTOS MAIS VENDIDOS
 
-SELECT TOP 10
-	S.ProductID, 
-	P.Name,
-	SUM(S.OrderQty) AS [Qtde. Vendas],
-	CAST(SUM(S.LineTotal) AS DECIMAL(10,2)) AS [Faturamento]
-FROM Sales.SalesOrderDetail S
-INNER JOIN Production.Product P
-	ON S.ProductID = P.ProductID
-GROUP BY 
-	S.ProductID,
-	p.Name
+WITH FaturamentoProdutos AS (
+	SELECT 
+		S.ProductID, 
+		P.Name,
+		SUM(S.OrderQty) AS [Qtde. Vendas],
+		CAST(SUM(S.LineTotal) AS DECIMAL(10,2)) AS [Faturamento]
+	FROM Sales.SalesOrderDetail S
+	INNER JOIN Production.Product P
+		ON S.ProductID = P.ProductID
+	GROUP BY 
+		S.ProductID,
+		p.Name
+)
+
+SELECT TOP 10 *
+FROM FaturamentoProdutos
 ORDER BY Faturamento DESC
+
+
 
 
 --VALIDAÇÃO OS DADOS

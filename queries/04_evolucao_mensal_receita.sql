@@ -12,13 +12,8 @@ WITH ReceitaMensal AS (
 		YEAR(SH.OrderDate),
 		MONTH(SH.OrderDate)
 )
-
+ 
 SELECT 
-	Ano,
-	Mes,
-	Faturamento,
+	*,
 	CAST(Faturamento - LAG(Faturamento) OVER (ORDER BY Ano, Mes) AS DECIMAL(10,2)) AS Evolucao
 FROM ReceitaMensal 
-ORDER BY 
-	Ano,
-	Mes

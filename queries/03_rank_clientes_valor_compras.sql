@@ -5,7 +5,7 @@ SELECT
 	RANK() OVER (ORDER BY SUM(SD.LineTotal) DESC) AS Ranking,
 	SH.CustomerID AS Id_Cliente,
 	CONCAT(PP.FirstName,' ',PP.LastName) AS Nome,
-	COUNT(DISTINCT SH.SalesOrderID) AS [Qtd. Compras],
+	COUNT(DISTINCT SH.SalesOrderID) AS [Qtde. Compras],
 	CAST(SUM(SD.LineTotal) AS DECIMAL(10,2)) AS [Total Gasto],
 	CAST((SUM(SD.LineTotal)*1.0)/COUNT(SD.LineTotal) AS DECIMAL(10,2)) AS [Ticket Médio Cliente]
 FROM Sales.SalesOrderHeader SH

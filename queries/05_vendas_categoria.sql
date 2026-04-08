@@ -2,8 +2,8 @@
 -- VENDAS POR CATEGORIA
 
 SELECT 
-	PSC.ProductCategoryID,
-	PC.Name,
+	PSC.ProductCategoryID AS Id_Produto,
+	PC.Name AS Nome,
 	SUM(SOD.OrderQty) AS [Quantidade Vendida],
 	CAST(SUM(SOD.LineTotal) AS DECIMAL(10,2)) AS [Valor Total],
 	CAST(SUM(SOD.LineTotal)*1.0/SUM(SOD.OrderQty) AS DECIMAL(10,2)) AS [Ticket Médio]
